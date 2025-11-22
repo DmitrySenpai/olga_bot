@@ -1,0 +1,10 @@
+{
+    "mysql_host": "localhost",
+    "mysql_port": "3306",
+    "mysql_user": "root",
+    "mysql_password": "12345",
+    "mysql_database": "olgabot",
+    "mysql_charset": "utf8mb4",
+
+    "bot_token": "TOKEN"
+}
